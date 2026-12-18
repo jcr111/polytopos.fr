@@ -1,11 +1,11 @@
 # polytopos.fr
 
-Site de l'entreprise Polytopos (SASU, éditeur d'applications pour musiciens), servi par GitHub Pages (HTTPS fourni par GitHub). C'est le site déclaré à Apple pour le compte développeur de l'organisation : il doit rester public, complet et sans page « en construction ».
+Site de l'entreprise Polytopos (SASU, conseil en ingénierie logicielle, arrangements musicaux, édition de logiciels musicaux), servi par GitHub Pages (HTTPS fourni par GitHub). C'est le site déclaré à Apple pour le compte développeur de l'organisation : il doit rester public, complet et sans page « en construction ».
 
 | Fichier | Rôle |
 |---|---|
 | `CNAME` | domaine servi par GitHub Pages (`polytopos.fr` ; `www` y est renvoyé par GitHub) |
-| `index.html`, `en.html` | accueil en français et en anglais : qui est Polytopos, ses applications, son approche, contact, informations légales |
+| `index.html`, `en.html` | accueil en français et en anglais : activités (conseil, arrangements, édition), fondateur, contact, informations légales |
 | `mentions-legales.html`, `legal.html` | mentions légales (français, version de référence) et traduction anglaise, pour polytopos.fr et music.polytopos.fr |
 | `404.html` | page introuvable (français et anglais) |
 | `style.css` | style commun, identique à celui des pages de GG Tuner |
