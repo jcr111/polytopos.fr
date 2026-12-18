@@ -5,8 +5,8 @@ Site de l'entreprise Polytopos (SASU, conseil en ingénierie logicielle, arrange
 | Fichier | Rôle |
 |---|---|
 | `CNAME` | domaine servi par GitHub Pages (`polytopos.fr` ; `www` y est renvoyé par GitHub) |
-| `index.html`, `en.html` | accueil en français et en anglais : activités (conseil, arrangements, édition), fondateur, contact, informations légales |
-| `mentions-legales.html`, `legal.html` | mentions légales (français, version de référence) et traduction anglaise, pour polytopos.fr et music.polytopos.fr |
+| `index.html`, `en.html` | accueil en français et en anglais : activités (conseil, arrangements, édition, avec un lien vers music.polytopos.fr), fondateur, contact (contact@polytopos.fr seul) |
+| `mentions-legales.html`, `legal.html` | mentions légales (français, version de référence) et traduction anglaise, pour polytopos.fr et music.polytopos.fr : seul endroit du site avec les coordonnées complètes |
 | `404.html` | page introuvable (français et anglais) |
 | `style.css` | style commun, identique à celui des pages de GG Tuner |
 | `gg-tuner.png` | icône de GG Tuner |
@@ -21,7 +21,7 @@ flowchart LR
   DNS --> P[GitHub Pages<br>dépôt polytopos.fr<br>site de l'entreprise]
   P -->|liens « Assistance », « Confidentialité »| M[GitHub Pages<br>music.polytopos.fr<br>pages des applications]
   M -->|lien « Polytopos »| P
-  DNS -.->|MX inchangé| G[Messagerie Google<br>music@polytopos.fr]
+  DNS -.->|MX inchangé| G[Messagerie Google<br>contact@ et music@polytopos.fr]
 ```
 
 ## Zone DNS (OVH)
